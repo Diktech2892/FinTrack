@@ -40,6 +40,8 @@ The production bundle is written to `dist/`.
 
 The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. Push the project to a GitHub repository on the `main` branch. The workflow installs dependencies, builds the Vite site with the repository path as its base URL, and publishes the `dist/` folder to GitHub Pages. It also supports manual runs from the Actions tab. App navigation uses URL hashes so routes work when hosted under a repository subpath. The source repository and site are public when you choose public visibility; the app itself stores each visitor's finance records only in that visitor's browser.
 
+Live site: https://diktech2892.github.io/FinTrack/
+
 ## Local storage, backup, and restore
 
 Transactions, budgets, goals, and preferences are stored under the `fintrack:data:v1` key in this browser profile. They remain on this device and do not synchronize to other devices. Clearing browser site data can remove them, so export a JSON backup from **Settings → Privacy & data** for safekeeping. Importing a backup validates its records and, after confirmation, replaces the current local workspace. The demo action also replaces existing records with clearly identified sample transactions, budgets, and goals. Clear data removes all FinTrack records from this browser.
